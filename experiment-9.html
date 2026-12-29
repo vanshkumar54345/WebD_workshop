@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid - Experiment 9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+
+        .container {
+            background-color: #f4f4f4;
+            border: 1px solid #000000;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        /* Desktop (large screens >= 1024px): 4 columns */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 15px 10px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+        }
+
+        .card img {
+            width: 80px;
+            height: 60px;
+            object-fit: contain;
+            margin-bottom: 8px;
+            color: #777777;
+            font-size: 12px;
+        }
+
+        .product-name {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 5px 0;
+            color: #000000;
+        }
+
+        .product-desc {
+            font-size: 11px;
+            color: #666666;
+            margin: 4px 0 6px 0;
+        }
+
+        .price {
+            font-size: 12px;
+            font-weight: bold;
+            color: #333333;
+        }
+
+        /* Tablet (medium screens <= 1024px): 2 columns */
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile (small screens <= 600px): 1 column */
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .student-info {
+            margin-top: 25px;
+            padding-top: 10px;
+            border-top: 1px solid #cccccc;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Responsive Product Grid</h2>
+
+        <div class="product-grid">
+            <div class="card">
+                <img src="product1.jpg" alt="Product 1">
+                <div class="product-name">Product 1</div>
+                <div class="product-desc">High-quality item with great features.</div>
+                <div class="price">&#8377;499</div>
+            </div>
+
+            <div class="card">
+                <img src="product2.jpg" alt="Product 2">
+                <div class="product-name">Product 2</div>
+                <div class="product-desc">Durable and stylish for daily use.</div>
+                <div class="price">&#8377;799</div>
+            </div>
+
+            <div class="card">
+                <img src="product3.jpg" alt="Product 3">
+                <div class="product-name">Product 3</div>
+                <div class="product-desc">Lightweight and comfortable.</div>
+                <div class="price">&#8377;1,299</div>
+            </div>
+
+            <div class="card">
+                <img src="product4.jpg" alt="Product 4">
+                <div class="product-name">Product 4</div>
+                <div class="product-desc">Trendy design with premium quality.</div>
+                <div class="price">&#8377;999</div>
+            </div>
+        </div>
+    </div>
+    <p>Nmae : Prabhat Gola</p>
+    <p>section : AIML-4</p>
+    <p>Ad. No. : 2026B15310249</p>
+</body>
+</html>
